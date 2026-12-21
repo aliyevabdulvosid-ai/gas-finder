@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: gas-finder
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    envVars:
+      - key: OPINET_KEY
+        sync: false   # Render 화면(Environment)에서 직접 입력
+      - key: PYTHON_VERSION
+        value: 3.11.9

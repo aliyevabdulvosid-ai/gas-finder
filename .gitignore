@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.db
+opinet_key.txt
+.env
+build/
+dist/
+*.spec
+venv/
+.venv/
